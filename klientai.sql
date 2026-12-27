@@ -1,1 +1,1 @@
-SELECT COUNT(*) FROM customers;
+SELECT COUNT(DISTINCT customer-id) FROM customers;
